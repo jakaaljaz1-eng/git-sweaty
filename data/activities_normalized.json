@@ -15130,5 +15130,18 @@
     "start_date_local": "2026-11-28T17:21:35Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-11-29",
+    "distance": 25056.2,
+    "elevation_gain": 192.0,
+    "id": "21169539241",
+    "moving_time": 2949.0,
+    "name": "Zwift - F2 W07 VO2 5x4min @107%",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-11-29T18:40:39Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
