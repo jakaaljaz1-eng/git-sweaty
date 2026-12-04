@@ -15156,5 +15156,31 @@
     "start_date_local": "2026-12-01T17:57:35Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-04",
+    "distance": 7789.8,
+    "elevation_gain": 12.0,
+    "id": "21227907630",
+    "moving_time": 814.0,
+    "name": "Zwift - Sir Bradley Wiggins | Ultimate Warm Up",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-04T17:33:08Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-04",
+    "distance": 12640.2,
+    "elevation_gain": 166.0,
+    "id": "21228247070",
+    "moving_time": 1803.0,
+    "name": "Zwift - FTP Ramp Test",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-04T17:47:13Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
