@@ -15182,5 +15182,18 @@
     "start_date_local": "2026-12-04T17:47:13Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-12",
+    "distance": 23632.9,
+    "elevation_gain": 203.0,
+    "id": "21317405871",
+    "moving_time": 2893.0,
+    "name": "Zwift - Volcano Climb in Watopia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-12T10:41:55Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
