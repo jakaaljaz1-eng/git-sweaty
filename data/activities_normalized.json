@@ -15195,5 +15195,18 @@
     "start_date_local": "2026-12-12T10:41:55Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-13",
+    "distance": 2671.1,
+    "elevation_gain": 276.0,
+    "id": "21330742363",
+    "moving_time": 2720.0,
+    "name": "Lunch Hike",
+    "raw_activity_type": "Hike",
+    "raw_type": "Hike",
+    "start_date_local": "2026-12-13T11:59:38Z",
+    "type": "Hike",
+    "year": 2026
   }
 ]
