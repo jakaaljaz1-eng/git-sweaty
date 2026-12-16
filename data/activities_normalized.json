@@ -15221,5 +15221,18 @@
     "start_date_local": "2026-12-14T18:29:40Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-15",
+    "distance": 33806.7,
+    "elevation_gain": 188.0,
+    "id": "21356263316",
+    "moving_time": 3409.0,
+    "name": "Zwift - F3 W09 Threshold 3x12min @93%",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-15T17:14:07Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
