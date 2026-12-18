@@ -15234,5 +15234,18 @@
     "start_date_local": "2026-12-15T17:14:07Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-18",
+    "distance": 23156.0,
+    "elevation_gain": 224.0,
+    "id": "21388865668",
+    "moving_time": 2771.0,
+    "name": "Zwift - F3 W09 VO2 5x3min @113%",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-18T15:13:53Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
